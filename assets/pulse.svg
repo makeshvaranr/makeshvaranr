@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
+<style>svg{color:#7566ce}@media(prefers-color-scheme:dark){svg{color:#b6aaff}}.motion{transform-origin:9px 9px;animation:move 3.8s ease-in-out infinite}@keyframes move{0%,100%{transform:scale(.68);opacity:.12}50%{transform:scale(1.18);opacity:.3}}@media(prefers-reduced-motion:reduce){.motion{animation:none}}</style>
+<g fill="currentColor"><circle cx="9" cy="9" r="3"/><circle class="motion" cx="9" cy="9" r="6.5" opacity=".22"/></g></svg>
