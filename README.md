@@ -2,8 +2,8 @@
 
 cs student. into cybersecurity, linux and music.
 
-currently working on **kaniyan**, a local osint tool.
+currently working on **kaniyan**, a local osint tool. <img src="./assets/pulse.svg" width="15" alt="" align="absmiddle">
 
 learning java and figuring things out along the way.
 
-[projects](https://github.com/makeshvaranr?tab=repositories)
+[projects <img src="./assets/drift.svg" width="14" alt="">](https://github.com/makeshvaranr?tab=repositories)
