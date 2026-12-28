@@ -1,4 +1,4 @@
-# hey, i'm makesh.
+## hey, i'm makesh. <img src="./assets/wave.svg" width="68" alt="" align="absmiddle">
 
 cs student. into cybersecurity, linux and music.
 
