@@ -1,4 +1,4 @@
-<img src="./assets/dusk.svg" width="100%" alt="A rooftop cat watches the train pass under a lavender evening sky.">
+<img src="./assets/hello.svg" width="100%" alt="hello, friend.">
 
 ## hey, i'm makesh. <img src="./assets/wave.svg" width="68" alt="" align="absmiddle">
 
