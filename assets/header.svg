@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Makeshvaran R — Developer and cybersecurity enthusiast</title><desc id="desc">A dark navy banner with electric blue highlights and a geometric network motif.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D17"/><stop offset="1" stop-color="#101C30"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#388BFF"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#789DBB" stroke-opacity=".09"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#2464C9" stop-opacity=".24"/><stop offset="1" stop-color="#2464C9" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+<ellipse cx="1005" cy="143" rx="320" ry="245" fill="url(#glow)"/>
+<g stroke="#4B94F7" fill="none" stroke-width="1.2" opacity=".38"><path d="M865 39L1003 70L1110 28L1170 126L1090 205L1160 303M865 39L808 144L928 201L1003 70L1090 205L928 201L1005 286L1160 303M808 144L865 295L928 201M1005 286L865 295M1110 28L1090 205M1170 126L1003 70"/></g>
+<g fill="#69B7FF"><circle cx="865" cy="39" r="3"/><circle cx="1003" cy="70" r="5"/><circle cx="1110" cy="28" r="3"/><circle cx="1170" cy="126" r="3"/><circle cx="1090" cy="205" r="5"/><circle cx="928" cy="201" r="4"/><circle cx="808" cy="144" r="3"/><circle cx="865" cy="295" r="3"/><circle cx="1005" cy="286" r="4"/><circle cx="1160" cy="303" r="3"/></g>
+<rect x="52" y="46" width="44" height="4" rx="2" fill="#60A5FA"/>
+<text x="108" y="51" font-family="monospace" font-size="16" letter-spacing="3" fill="#83B9FC">DEVELOPER / SECURITY ENTHUSIAST</text>
+<text x="50" y="139" font-family="Arial, Helvetica, sans-serif" font-size="73" font-weight="700" letter-spacing="-2" fill="#F4F7FD">Makeshvaran R.</text>
+<text x="54" y="190" font-family="monospace" font-size="23" fill="#ADC3DE">Computer Science · Cybersecurity · Software Engineering</text>
+<path d="M54 224H689" stroke="#33445B"/>
+<text x="54" y="264" font-family="monospace" font-size="19" fill="#60A5FA">~/</text>
+<text x="88" y="264" font-family="monospace" font-size="19" fill="#D5E4F5">learn. build. iterate.</text>
+<rect x="54" y="292" width="1092" height="3" rx="1.5" fill="url(#accent)" opacity=".65"/>
+</svg>
