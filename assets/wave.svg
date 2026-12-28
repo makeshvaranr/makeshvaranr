@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 40" width="108" height="40">
+<style>g{stroke:#7566ce}@media(prefers-color-scheme:dark){g{stroke:#b6aaff}}path{transform-origin:0 20px;animation:pulse 1.9s ease-in-out infinite}@keyframes pulse{0%,100%{transform:scaleY(.35)}30%{transform:scaleY(1)}55%{transform:scaleY(.48)}72%{transform:scaleY(.78)}}@media(prefers-reduced-motion:reduce){path{animation:none}}</style>
+<g stroke-width="3.4" stroke-linecap="round">
+<path d="M9 18v4" style="animation-delay:-40ms"/>
+<path d="M15 16v8" style="animation-delay:-147ms"/>
+<path d="M21 12v16" style="animation-delay:-254ms"/>
+<path d="M27 15v10" style="animation-delay:-361ms"/>
+<path d="M33 8v24" style="animation-delay:-468ms"/>
+<path d="M39 4v32" style="animation-delay:-575ms"/>
+<path d="M45 11v18" style="animation-delay:-682ms"/>
+<path d="M51 15v10" style="animation-delay:-789ms"/>
+<path d="M57 9v22" style="animation-delay:-896ms"/>
+<path d="M63 6v28" style="animation-delay:-1003ms"/>
+<path d="M69 13v14" style="animation-delay:-1110ms"/>
+<path d="M75 16v8" style="animation-delay:-1217ms"/>
+<path d="M81 11v18" style="animation-delay:-1324ms"/>
+<path d="M87 14v12" style="animation-delay:-1431ms"/>
+<path d="M93 17v6" style="animation-delay:-1538ms"/>
+<path d="M99 18v4" style="animation-delay:-1645ms"/>
+</g></svg>
